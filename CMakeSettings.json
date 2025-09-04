@@ -1,0 +1,16 @@
+﻿{
+  "configurations": [
+    {
+      "name": "Release_FPFH",
+      "generator": "Ninja",
+      "configurationType": "Release",
+      "inheritEnvironments": [ "msvc_x64_x64" ],
+      "buildRoot": "${projectDir}\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": "",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "cmakeToolchain": "D:/MANO/Programos_Libraries_ir_Instalai/vcpkg/scripts/buildsystems/vcpkg.cmake"
+    }
+  ]
+}
