@@ -14,8 +14,7 @@ add_definitions(${PCL_DEFINITIONS})
 
 find_package(Boost REQUIRED COMPONENTS program_options)
 
-#add_subdirectory("PATH/polyscope" "polyscope")
-add_subdirectory("D:/MANO/Programos_Libraries_ir_Instalai/C_headers/polyscope" "polyscope")
+add_subdirectory("PATH/polyscope" "polyscope")
 
 add_executable (alignment_FPFH alignment_FPFH.cpp)
 
