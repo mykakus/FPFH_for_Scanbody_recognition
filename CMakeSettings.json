@@ -10,7 +10,8 @@
       "cmakeCommandArgs": "",
       "buildCommandArgs": "",
       "ctestCommandArgs": "",
-      "cmakeToolchain": "D:/MANO/Programos_Libraries_ir_Instalai/vcpkg/scripts/buildsystems/vcpkg.cmake"
+      "cmakeToolchain": "PATH/vcpkg/scripts/buildsystems/vcpkg.cmake"
     }
   ]
+
 }
